@@ -17,7 +17,7 @@ CREATE TABLE felhasznalok (
         'felhasznalo',
         'admin',
         'szuperadmin'
-        ) NOT NULL DEFAULT 'vendeg',
+        ) NOT NULL DEFAULT 'felhasznalo',
     letrehozva DATETIME DEFAULT CURRENT_TIMESTAMP,
     aktiv TINYINT(1) NOT NULL DEFAULT 1
 );
